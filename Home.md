@@ -13,5 +13,6 @@ PKIっぽいところとASN.1っぽいところがあるよ
 PKIはITU-T X.500系の X.509 などが中心っぽいのでそのあたりをまとめてみたいところ
 
 * [[X.509]]
- * [[RFC5280]]
- * [[RFC9608]]
+ * [[RFC2986]] PKCS #10: Certification Request Syntax Specification Version 1.7
+ * [[RFC5280]] Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile
+ * [[RFC9608]] No Revocation Available for X.509 Public Key Certificates
